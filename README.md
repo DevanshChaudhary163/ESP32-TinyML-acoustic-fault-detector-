@@ -274,5 +274,7 @@ This improves firmware structure because SD card writes can be slow. The inferen
 
 ## Example Serial Output
 
-<img width="1482" height="696" alt="image" src="https://github.com/user-attachments/assets/6218b75d-9727-4e76-8dcb-44cfa2f3ab20" />
-<img width="1433" height="671" alt="image" src="https://github.com/user-attachments/assets/36ae5fbc-523b-4080-89d5-8420870714d8" />
+<img width="1433" height="671" alt="WhatsApp Image 2026-06-05 at 13 52 44" src="https://github.com/user-attachments/assets/1ded35c9-bb78-4f2b-8f6b-6fc810b6072f" />
+
+<img width="1433" height="671" alt="WhatsApp Image 2026-06-05 at 13 52 44" src="https://github.com/user-attachments/assets/3f2e1ba8-2245-445a-9a26-0b9463e24225" />
+
