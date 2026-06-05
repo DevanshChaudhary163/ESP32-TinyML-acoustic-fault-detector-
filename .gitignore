@@ -1,0 +1,34 @@
+# ESP-IDF build folders
+build/
+**/build/
+
+# ESP-IDF managed components
+managed_components/
+**/managed_components/
+
+# ESP-IDF generated files
+dependencies.lock
+**/dependencies.lock
+sdkconfig.old
+**/sdkconfig.old
+
+# Ignore local sdkconfig, keep sdkconfig.example instead
+sdkconfig
+**/sdkconfig
+
+# Binary outputs
+*.bin
+*.elf
+*.map
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
